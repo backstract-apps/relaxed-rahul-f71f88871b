@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-6f89ac7839c94c57b1a2fec5e1217324-deployment-37ff526f-b327-496d-a790-b2b4407878f1
+  namespace: apps-dev
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "shivam_auth"
+    AUTH_P_TABLE_OPTION: ""
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "hjgjdhgdhgkjdgkjdhjhghkdjhgkjdfhg"
+    AUTH_P_TOKEN_EXPIRY: "10080"
+    AUTH_P_ENABLED_METHODS: "PASS"

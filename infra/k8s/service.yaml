@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: relaxed-rahul-f71f88871b-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: relaxed-rahul-f71f88871b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
